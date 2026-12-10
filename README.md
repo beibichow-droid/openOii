@@ -32,45 +32,34 @@
 
 <table>
   <tr>
-    <td align="center" width="38%" valign="middle">
+    <td align="center" width="54%" valign="middle">
       <a href="https://metaso.cn/minimax-h3/?s=KomaSlate">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./doc/metaso-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="./doc/metaso.png" />
-          <img src="./doc/metaso.png" alt="秘塔科技 — MiniMax H3 视频生成 API" width="230" />
-        </picture>
+        <img src="./doc/metaso.png" alt="秘塔科技 — MiniMax H3 视频生成 API" width="76%" />
       </a>
-      <br /><br />
-      <a href="https://metaso.cn/minimax-h3/?s=KomaSlate">
-        <img src="https://img.shields.io/badge/768P-%C2%A50.01%2Fs-1E4EC7?style=flat-square" alt="768P 低至 0.01 元/秒" />
-        <img src="https://img.shields.io/badge/1080P-%C2%A50.016%2Fs-2563EB?style=flat-square" alt="1080P 低至 0.016 元/秒" />
-      </a>
-      <br />
-      <sub>8000 张 GPU 集群 · 支持直出 30 秒视频</sub>
     </td>
-    <td width="62%" valign="middle">
-      <p><strong><a href="https://metaso.cn/minimax-h3/?s=KomaSlate">MiniMax H3 视频生成 API｜秘塔科技</a></strong></p>
-      <p>秘塔科技提供高性价比的 <strong>MiniMax H3</strong> 视频生成服务——视频生成 <strong>1 分钱一秒</strong>，8000 张 GPU 支撑服务：</p>
+    <td width="46%" valign="middle">
+      <p><a href="https://metaso.cn/minimax-h3/?s=KomaSlate"><strong>MiniMax H3 视频生成 API｜秘塔科技</strong></a></p>
+      <p>
+        秘塔科技提供高性价比的 <strong>MiniMax H3</strong> 视频生成服务：视频生成 1 分钱一秒，8000 张 GPU 支撑服务，比本地部署还便宜
+      </p>
       <ul>
-        <li><strong>极致性价比</strong>：768P 低至 <strong>0.01 元/秒</strong>，1080P 低至 <strong>0.016 元/秒</strong>，比本地部署还便宜</li>
-        <li><strong>长视频直出</strong>：支持直出 <strong>30 秒</strong>视频</li>
-        <li><strong>即插即用</strong>：API 兼容 <strong>OpenAI 协议</strong>、<strong>ComfyUI</strong>，无缝接入工作流</li>
+        <li>768P 低至 0.01 元/秒，1080P 低至 0.016 元/秒</li>
+        <li>支持直出 30 秒视频</li>
+        <li>API 兼容 OpenAI 协议、ComfyUI</li>
       </ul>
-      <p><strong>🎁 通过 <a href="https://metaso.cn/minimax-h3/?s=KomaSlate">KomaSlate 专属链接注册</a>，即可领取赠送额度及专属优惠</strong></p>
+      <p><strong>🎁 <a href="https://metaso.cn/minimax-h3/?s=KomaSlate">通过 KomaSlate 专属链接注册，领取赠送额度及专属优惠</a></strong></p>
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td align="center" width="58%" valign="top">
+    <td align="center" width="54%" valign="middle">
       <a href="https://bloome.im/app?utm_medium=github&utm_source=Xeron2000-openOii-ivor-202607">
         <img src="./doc/Bloome.png" alt="Bloome — 加速世界向人机协作团队转型" width="100%" />
       </a>
     </td>
-    <td width="42%" valign="middle">
-      <p>也在研究像 <strong>KomaSlate</strong> 这样的分阶段可控 AI 工作流？</p>
+    <td width="46%" valign="middle">
+      <p><a href="https://bloome.im/app?utm_medium=github&utm_source=Xeron2000-openOii-ivor-202607"><strong>Bloome · 多 AI 协作工作台</strong></a></p>
       <p>
+        也在研究像 <strong>KomaSlate</strong> 这样的分阶段可控 AI 工作流？
         <a href="https://bloome.im/app?utm_medium=github&utm_source=Xeron2000-openOii-ivor-202607"><strong>Bloome</strong></a>
         让 Claude、ChatGPT、DeepSeek 等多个 AI 在同一对话里协作——互相质疑、交叉核对、一起把结果打磨到位
       </p>
